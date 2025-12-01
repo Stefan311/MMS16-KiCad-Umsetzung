@@ -33,3 +33,7 @@ Stromlaufplan komplett, Routing komplett, Funktion NICHT verifiziert
 ---
 KGS-K7070 (A7100-Variante)
 Stromlaufplan komplett, Routing komplett, Funktion NICHT verifiziert
+
+---
+ABG-K7075
+Stromlaufplan komplett, Routing komplett, Funktion NICHT verifiziert
